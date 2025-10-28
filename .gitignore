@@ -1,0 +1,9 @@
+# უსაფრთხოების გამორიცხვა
+*.log
+*.bak
+*.tmp
+*.swp
+__pycache__/
+*.pyc
+.env
+setup_git.sh
